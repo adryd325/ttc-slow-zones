@@ -3,7 +3,7 @@ This repository tracks changes of the [TTC's reduced speed zones](https://www.tt
 
 The TTC's internal slow-zone list changes multiple times a day and publsihed data lags behind, so this repo isn't *perfect*.
 
-Updated: 2026-11-27 09:56
+Updated: 2026-11-29 17:11
 
 ![Map of the TTC's slow zones](./map-current.png)  
 <small>The map graphic pulled from the TTC's website doesn't always match the slow-zones listed in the table below.</small>
