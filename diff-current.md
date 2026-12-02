@@ -10,5 +10,5 @@
   | 1  | Queen          | TMU           | North towards Finch  |
   | 1  | Davisville     | Eglinton      | North towards Finch  |
   | 2  | Greenwood      | Donlands      | West towards Kipling |
-  | 2  | Warden         | Victoria Park | West towards Kipling |
+- | 2  | Warden         | Victoria Park | West towards Kipling |
 ```
