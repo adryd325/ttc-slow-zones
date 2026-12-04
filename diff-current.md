@@ -2,13 +2,14 @@
 ```diff
   | Ln | From           | To            | Direction            |
   | -- | -------------- | ------------- | -------------------- |
-  | 1  | Sheppard West  | Wilson        | South towards Finch  |
+- | 1  | Sheppard West  | Wilson        | South towards Finch  |
   | 1  | Wilson         | Sheppard West | North towards VMC    |
-+ | 1  | Cedarvale      | Glencairn     | North towards VMC    |
+  | 1  | Cedarvale      | Glencairn     | North towards VMC    |
   | 1  | St. Clair West | Cedarvale     | North towards VMC    |
   | 1  | St. Clair West | Dupont        | South towards Finch  |
   | 1  | Union          | King          | North towards Finch  |
   | 1  | Queen          | TMU           | North towards Finch  |
   | 1  | Davisville     | Eglinton      | North towards Finch  |
-  | 2  | Greenwood      | Donlands      | West towards Kipling |
+- | 2  | Greenwood      | Donlands      | West towards Kipling |
++ | 2  | Christie       | Bathurst      | East towards Kennedy |
 ```

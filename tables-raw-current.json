@@ -19,7 +19,7 @@
         "25",
         "58",
         "Track issue",
-        "TBD"
+        "Mid-December"
       ],
       [
         "Northbound Wilson to Sheppard West",
@@ -29,7 +29,7 @@
         "35",
         "71",
         "Track issue",
-        "TBD"
+        "Mid-December"
       ]
     ],
     "headings": [
@@ -46,16 +46,6 @@
   },
   {
     "table": [
-      [
-        "Southbound Sheppard West to Wilson",
-        "213",
-        "2,047",
-        "10",
-        "20",
-        "63",
-        "Track issue",
-        "Mid-December"
-      ],
       [
         "Southbound St Clair West to Dupont",
         "279",
@@ -112,14 +102,14 @@
   {
     "table": [
       [
-        "Westbound Greenwood to Donlands (x2)",
-        "424",
-        "738",
-        "58",
-        "22",
-        "62",
-        "Track issues",
-        "Early December"
+        "Eastbound Christie to Bathurst",
+        "166",
+        "575",
+        "29",
+        "15",
+        "56",
+        "Track issue",
+        "TBD"
       ]
     ],
     "headings": [
@@ -132,6 +122,6 @@
       "Reason",
       "Target removal"
     ],
-    "title": "Line 2 (Bloor-Danforth) to Kipling Station"
+    "title": "Line 2 (Bloor-Danforth) to Kennedy Station"
   }
 ]
