@@ -3,25 +3,24 @@ This repository tracks changes of the [TTC's reduced speed zones](https://www.tt
 
 The TTC's internal slow-zone list changes multiple times a day and publsihed data lags behind, so this repo isn't *perfect*.
 
-Updated: 2026-12-04 10:07
+Updated: 2026-12-07 09:49
 
 ![Map of the TTC's slow zones](./map-current.png)  
 <small>The map graphic pulled from the TTC's website doesn't always match the slow-zones listed in the table below.</small>
 
 
 ```diff
-  | Ln | From           | To            | Direction            |
-  | -- | -------------- | ------------- | -------------------- |
-- | 1  | Sheppard West  | Wilson        | South towards Finch  |
-  | 1  | Wilson         | Sheppard West | North towards VMC    |
-  | 1  | Cedarvale      | Glencairn     | North towards VMC    |
-  | 1  | St. Clair West | Cedarvale     | North towards VMC    |
-  | 1  | St. Clair West | Dupont        | South towards Finch  |
-  | 1  | Union          | King          | North towards Finch  |
-  | 1  | Queen          | TMU           | North towards Finch  |
-  | 1  | Davisville     | Eglinton      | North towards Finch  |
-- | 2  | Greenwood      | Donlands      | West towards Kipling |
-+ | 2  | Christie       | Bathurst      | East towards Kennedy |
+  | Ln | From           | To             | Direction            |
+  | -- | -------------- | -------------- | -------------------- |
+  | 1  | Wilson         | Sheppard West  | North towards VMC    |
+  | 1  | Cedarvale      | Glencairn      | North towards VMC    |
+  | 1  | St. Clair West | Cedarvale      | North towards VMC    |
+  | 1  | St. Clair West | Dupont         | South towards Finch  |
+  | 1  | Union          | King           | North towards Finch  |
+  | 1  | Queen          | TMU            | North towards Finch  |
+  | 1  | Davisville     | Eglinton       | North towards Finch  |
++ | 1  | York Mills     | Sheppard-Yonge | North towards Finch  |
+  | 2  | Christie       | Bathurst       | East towards Kennedy |
 ```
 
 <small>Diff between the previous table on the TTC's website and the current one</small>

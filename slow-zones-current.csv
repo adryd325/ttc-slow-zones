@@ -6,4 +6,5 @@ line,fromStation,toStation,directionTerminus,direction,order,affectedLengthMeter
 1,Union,King,Finch,North,21,168,37,20,36,454,Track issue,Mid-December
 1,Queen,TMU,Finch,North,23,152,35,15,44,437,Track issue,Early January
 1,Davisville,Eglinton,Finch,North,31,174,19,40,48,895,Track issue,Spring 2027
+1,York Mills,Sheppard-Yonge,Finch,North,34,131,7,25,49,1956,Track issue,TBD
 2,Christie,Bathurst,Kennedy,East,12,166,29,15,56,575,Track issue,TBD
