@@ -6,9 +6,10 @@
   | 1  | Cedarvale      | Glencairn      | North towards VMC    |
   | 1  | St. Clair West | Cedarvale      | North towards VMC    |
   | 1  | St. Clair West | Dupont         | South towards Finch  |
++ | 1  | St. Andrew     | Union          | South towards Finch  |
   | 1  | Union          | King           | North towards Finch  |
   | 1  | Queen          | TMU            | North towards Finch  |
   | 1  | Davisville     | Eglinton       | North towards Finch  |
-+ | 1  | York Mills     | Sheppard-Yonge | North towards Finch  |
+  | 1  | York Mills     | Sheppard-Yonge | North towards Finch  |
   | 2  | Christie       | Bathurst       | East towards Kennedy |
 ```

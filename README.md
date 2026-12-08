@@ -3,7 +3,7 @@ This repository tracks changes of the [TTC's reduced speed zones](https://www.tt
 
 The TTC's internal slow-zone list changes multiple times a day and publsihed data lags behind, so this repo isn't *perfect*.
 
-Updated: 2026-12-07 09:49
+Updated: 2026-12-08 09:47
 
 ![Map of the TTC's slow zones](./map-current.png)  
 <small>The map graphic pulled from the TTC's website doesn't always match the slow-zones listed in the table below.</small>
@@ -16,10 +16,11 @@ Updated: 2026-12-07 09:49
   | 1  | Cedarvale      | Glencairn      | North towards VMC    |
   | 1  | St. Clair West | Cedarvale      | North towards VMC    |
   | 1  | St. Clair West | Dupont         | South towards Finch  |
++ | 1  | St. Andrew     | Union          | South towards Finch  |
   | 1  | Union          | King           | North towards Finch  |
   | 1  | Queen          | TMU            | North towards Finch  |
   | 1  | Davisville     | Eglinton       | North towards Finch  |
-+ | 1  | York Mills     | Sheppard-Yonge | North towards Finch  |
+  | 1  | York Mills     | Sheppard-Yonge | North towards Finch  |
   | 2  | Christie       | Bathurst       | East towards Kennedy |
 ```
 
