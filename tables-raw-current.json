@@ -2,6 +2,16 @@
   {
     "table": [
       [
+        "Northbound St Andrew to Osgoode",
+        "165",
+        "392",
+        "42",
+        "15",
+        "44",
+        "Track issue",
+        "TBD"
+      ],
+      [
         "Northbound St Clair West to Cedarvale",
         "221",
         "2,617",
@@ -20,16 +30,6 @@
         "58",
         "Track issue",
         "Mid-December"
-      ],
-      [
-        "Northbound Wilson to Sheppard West",
-        "410",
-        "2,032",
-        "20",
-        "35",
-        "71",
-        "Track issue",
-        "Mid-December"
       ]
     ],
     "headings": [
@@ -46,6 +46,16 @@
   },
   {
     "table": [
+      [
+        "Southbound Sheppard West to Wilson",
+        "427",
+        "2,047",
+        "21",
+        "15",
+        "63",
+        "Track issue",
+        "TBD"
+      ],
       [
         "Southbound St Clair West to Dupont",
         "279",

@@ -1,0 +1,12 @@
+line,fromStation,toStation,directionTerminus,direction,order,affectedLengthMeters,percentUnderReduceSpeed,reducedSpeedKmph,normalSpeedKmph,distanceBetweenStnsMeters,reason,targetRemoval
+1,Sheppard West,Wilson,Finch,South,6,427,21,15,63,2047,Track issue,TBD
+1,Cedarvale,Glencairn,VMC,North,11,163,16,25,58,1001,Track issue,Mid-December
+1,St. Clair West,Cedarvale,VMC,North,12,221,8,25,53,2617,Track issue,Early January
+1,St. Clair West,Dupont,Finch,South,12,279,19,25,65,1441,Track issue,Mid-December
+1,St. Andrew,Osgoode,VMC,North,20,165,42,15,44,392,Track issue,TBD
+1,St. Andrew,Union,Finch,South,20,152,25,20,40,598,Track issue,TBD
+1,Union,King,Finch,North,21,168,37,20,36,454,Track issue,Mid-December
+1,Queen,TMU,Finch,North,23,152,35,15,44,437,Track issue,Early January
+1,Davisville,Eglinton,Finch,North,31,174,19,40,48,895,Track issue,Spring 2027
+1,York Mills,Sheppard-Yonge,Finch,North,34,131,7,25,49,1956,Track issue,TBD
+2,Christie,Bathurst,Kennedy,East,12,166,29,15,56,575,Track issue,TBD
