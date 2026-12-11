@@ -5,8 +5,9 @@ line,fromStation,toStation,directionTerminus,direction,order,affectedLengthMeter
 1,Cedarvale,St. Clair West,Finch,South,11,206,8,40,60,2629,Track issue,TBD
 1,St. Clair West,Cedarvale,VMC,North,12,221,8,25,53,2617,Track issue,Early January
 1,St. Clair West,Dupont,Finch,South,12,279,19,25,65,1441,Track issue,Late December
-1,St. Andrew,Osgoode,VMC,North,20,165,42,15,44,392,Track issue,TBD
-1,St. Andrew,Union,Finch,South,20,152,25,20,40,598,Track issue,TBD
+1,Osgoode,St. Andrew,Finch,South,19,3,1,15,51,386,Track issue,TBD
+1,St. Andrew,Osgoode,VMC,North,20,165,42,15,44,392,Track issue,Late December
+1,St. Andrew,Union,Finch,South,20,152,25,20,40,598,Track issue,Late January
 1,Union,King,Finch,North,21,168,37,20,36,454,Track issue,Late December
 1,Queen,TMU,Finch,North,23,152,35,15,44,437,Track issue,Early January
 1,Davisville,Eglinton,Finch,North,31,174,19,40,48,895,Track issue,Spring 2027
