@@ -1,5 +1,5 @@
 line,fromStation,toStation,directionTerminus,direction,order,affectedLengthMeters,percentUnderReduceSpeed,reducedSpeedKmph,normalSpeedKmph,distanceBetweenStnsMeters,reason,targetRemoval
-1,Sheppard West,Wilson,Finch,South,6,427,21,15,63,2047,Track issue,Late January
+1,Sheppard West,Wilson,Finch,South,6,195,10,15,63,2047,Track issue,Late January
 1,Yorkdale,Wilson,VMC,North,8,157,14,40,64,1108,Track issue,TBD
 1,Cedarvale,Glencairn,VMC,North,11,163,16,25,58,1001,Track issue,Mid-December
 1,Cedarvale,St. Clair West,Finch,South,11,206,8,40,60,2629,Track issue,TBD

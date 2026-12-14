@@ -8,7 +8,7 @@
   | 1  | Cedarvale      | St. Clair West | South towards Finch  |
   | 1  | St. Clair West | Cedarvale      | North towards VMC    |
   | 1  | St. Clair West | Dupont         | South towards Finch  |
-+ | 1  | Osgoode        | St. Andrew     | South towards Finch  |
+  | 1  | Osgoode        | St. Andrew     | South towards Finch  |
   | 1  | St. Andrew     | Osgoode        | North towards VMC    |
   | 1  | St. Andrew     | Union          | South towards Finch  |
   | 1  | Union          | King           | North towards Finch  |
