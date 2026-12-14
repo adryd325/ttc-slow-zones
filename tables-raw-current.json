@@ -22,16 +22,6 @@
         "Early January"
       ],
       [
-        "Northbound Cedarvale to Glencairn",
-        "163",
-        "1,001",
-        "16",
-        "25",
-        "58",
-        "Track issue",
-        "Mid-December"
-      ],
-      [
         "Northbound Yorkdale to Wilson",
         "157",
         "1,108",
@@ -57,14 +47,24 @@
   {
     "table": [
       [
-        "Southbound Sheppard West to Wilson",
-        "195",
+        "Southbound Sheppard West to Wilson (x2)",
+        "347",
         "2,047",
-        "10",
-        "15",
+        "17",
+        "20",
         "63",
+        "Track issues",
+        "TBD"
+      ],
+      [
+        "Southbound Yorkdale to Lawrence West",
+        "157",
+        "1,122",
+        "14",
+        "20",
+        "71",
         "Track issue",
-        "Late January"
+        "TBD"
       ],
       [
         "Southbound Cedarvale to St Clair West",
@@ -85,6 +85,16 @@
         "65",
         "Track issue",
         "Late December"
+      ],
+      [
+        "Southbound St George to Museum",
+        "152",
+        "641",
+        "24",
+        "25",
+        "34",
+        "Track issue",
+        "TBD"
       ],
       [
         "Southbound Osgoode to St Andrew",
@@ -125,6 +135,16 @@
         "44",
         "Track issue",
         "Early January"
+      ],
+      [
+        "Northbound Wellesley to Bloor-Yonge",
+        "164",
+        "548",
+        "30",
+        "30",
+        "36",
+        "Track issue",
+        "TBD"
       ],
       [
         "Northbound Davisville to Eglinton",
