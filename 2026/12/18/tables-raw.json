@@ -1,0 +1,162 @@
+[
+  {
+    "table": [
+      [
+        "Northbound St Andrew to Osgoode",
+        "165",
+        "392",
+        "42",
+        "15",
+        "44",
+        "Track issue",
+        "Early January"
+      ],
+      [
+        "Northbound St Clair West to Cedarvale",
+        "221",
+        "2,617",
+        "8",
+        "25",
+        "53",
+        "Track issue",
+        "Early January"
+      ],
+      [
+        "Northbound Yorkdale to Wilson",
+        "157",
+        "1,108",
+        "14",
+        "40",
+        "64",
+        "Track issue",
+        "TBD"
+      ]
+    ],
+    "headings": [
+      "Location",
+      "Length of defect (metres)",
+      "Distance between stations (metres)",
+      "Track under reduced speed (%)",
+      "Reduced speed (km/h)",
+      "Normal speed (km/h)",
+      "Reason",
+      "Target removal"
+    ],
+    "title": "Line 1 (Yonge-University) to Vaughan Metropolitan Centre Station"
+  },
+  {
+    "table": [
+      [
+        "Southbound Sheppard West to Wilson (x2)",
+        "347",
+        "2,047",
+        "17",
+        "20",
+        "63",
+        "Track issues",
+        "Late December"
+      ],
+      [
+        "Southbound Yorkdale to Lawrence West",
+        "157",
+        "1,122",
+        "14",
+        "20",
+        "71",
+        "Track issue",
+        "Late December"
+      ],
+      [
+        "Southbound Cedarvale to St Clair West",
+        "206",
+        "2,629",
+        "8",
+        "40",
+        "60",
+        "Track issue",
+        "Late January"
+      ],
+      [
+        "Southbound St Clair West to Dupont",
+        "279",
+        "1,441",
+        "19",
+        "25",
+        "65",
+        "Track issue",
+        "Late December"
+      ],
+      [
+        "Southbound Osgoode to St Andrew",
+        "3",
+        "386",
+        "1",
+        "15",
+        "51",
+        "Track issue",
+        "Early January"
+      ],
+      [
+        "Southbound St Andrew to Union",
+        "152",
+        "598",
+        "25",
+        "20",
+        "40",
+        "Track issue",
+        "Late January"
+      ],
+      [
+        "Northbound Union to King",
+        "168",
+        "454",
+        "37",
+        "20",
+        "36",
+        "Track issue",
+        "Late December"
+      ],
+      [
+        "Northbound Queen to TMU",
+        "152",
+        "437",
+        "35",
+        "15",
+        "44",
+        "Track issue",
+        "Early January"
+      ],
+      [
+        "Northbound Wellesley to Bloor-Yonge",
+        "164",
+        "548",
+        "30",
+        "30",
+        "36",
+        "Track issue",
+        "Late January"
+      ],
+      [
+        "Northbound Davisville to Eglinton",
+        "174",
+        "895",
+        "19",
+        "40",
+        "48",
+        "Track issue",
+        "Spring 2027"
+      ]
+    ],
+    "headings": [
+      "Location",
+      "Length of defect (metres)",
+      "Distance between stations (metres)",
+      "Track under reduced speed (%)",
+      "Reduced speed (km/h)",
+      "Normal speed (km/h)",
+      "Reason",
+      "Target removal"
+    ],
+    "title": "Line 1 (Yonge-University) to Finch Station"
+  }
+]
